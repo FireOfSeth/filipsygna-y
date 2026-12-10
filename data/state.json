@@ -3,11 +3,11 @@
   "riskPct": 20,
   "paused": false,
   "chatId": "7037804334",
-  "lastScanBar": 1796875200,
+  "lastScanBar": 1796932800,
   "lastSummaryDay": "2026-12-06",
   "lastScan": {
-    "at": 1796617415104,
-    "pairs": 74,
+    "at": 1796933561920,
+    "pairs": 94,
     "found": 0
   },
   "cooldowns": {
